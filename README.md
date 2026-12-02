@@ -28,4 +28,7 @@
     <td align="center" width="25%"><a href="https://ghermin.github.io/no-noob-no-arnaque/"><img src="https://ghermin.github.io/assets/projects/no-noob-no-arnaque.svg" width="64" height="64" alt=""><br><b>No Noob No Arnaque</b></a></td>
     <td align="center" width="25%"><a href="https://ghermin.github.io/la-quittance/"><img src="https://ghermin.github.io/assets/projects/la-quittance.svg" width="64" height="64" alt=""><br><b>La Quittance</b></a></td>
   </tr>
+  <tr>
+    <td align="center" width="25%"><a href="https://ghermin.github.io/classeur/"><img src="https://ghermin.github.io/assets/projects/classeur.svg" width="64" height="64" alt=""><br><b>Classeur TCG</b></a></td>
+  </tr>
 </table>
